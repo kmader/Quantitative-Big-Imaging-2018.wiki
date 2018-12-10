@@ -1,4 +1,4 @@
-Here is the output from the `conda list -n qbi2018` at the time the course was taught.
+Here is the output from the `conda list -n qbi2018` at the time the course was taught. While not all of these packages are absolutely necessary to run every lecture, many are dependencies of other packages.
 
 ```
 # packages in environment at /Users/kevinmader/miniconda3/envs/qbi2018:
